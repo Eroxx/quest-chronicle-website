@@ -91,6 +91,8 @@ footer a{color:var(--accent)}
   .doc li{margin:6px 0}
   .doc table{width:100%;border-collapse:collapse;margin:16px 0}
   .doc th,.doc td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .doc td,.doc td .mono{overflow-wrap:anywhere}
+  @media(max-width:640px){.doc table,.doc tbody,.doc tr,.doc td{display:block;width:100%;box-sizing:border-box}.doc th{display:none}.doc td{border:0;padding:3px 0}.doc tr{border-bottom:1px solid var(--line);padding:10px 0}.doc td:nth-child(2)::before{content:"Sent: ";font-weight:600}.doc td:nth-child(3)::before{content:"Comes back: ";font-weight:600}}
   .doc th{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
   .back{display:inline-block;margin-bottom:8px}
 </style>
@@ -100,7 +102,7 @@ footer a{color:var(--accent)}
   <div class="wrap doc">
     <a class="back mono" href="index.html">&lsaquo; Quest Chronicle</a>
     <h1>Privacy Policy</h1>
-    <p class="mono">Last updated 30 October 2026</p>
+    <p class="mono">Last updated 23 December 2026</p>
 
     <p>Quest Chronicle has no account, no analytics, no advertising and no tracking of any kind.
       There is no server run by the developer, and your library is never sent to him.</p>
@@ -142,7 +144,8 @@ footer a{color:var(--accent)}
             achievements</td></tr>
       <tr><td>Xbox, through OpenXBL<br><span class="mono">xbl.io</span></td>
           <td>Your own OpenXBL key</td>
-          <td>What you are playing and when you last played each game</td></tr>
+          <td>What you are playing, the games you have played and when, and your achievements in
+            them</td></tr>
       <tr><td>Microsoft Store catalog<br><span class="mono">displaycatalog.mp.microsoft.com</span></td>
           <td>The title of an Xbox game you have not started yet. Nothing about you or your
             account</td>

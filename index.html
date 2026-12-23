@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quest Chronicle — every game you own, every session you play</title>
-<meta name="description" content="A game library and play tracker for Mac, iPhone and iPad. Connect Steam or Xbox and it logs your sessions while you play. Finds your cover art, and keeps thousands of games in order.">
+<meta name="description" content="A game library and play tracker for Mac, iPhone and iPad. Connect Steam, Xbox or PlayStation and it logs your sessions while you play. Finds your cover art, and keeps thousands of games in order.">
 
 <meta property="og:title" content="Quest Chronicle">
 <meta property="og:description" content="Every game you own. Every session you play. A game library and play tracker for Mac, iPhone and iPad.">
@@ -152,7 +152,7 @@ a{color:var(--action)}
 
 /* --------------------------------------------------------------- stats */
 .stats{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:42px}
-@media(min-width:680px){.stats{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:680px){.stats{grid-template-columns:repeat(2,1fr)}}
 .stat{background:var(--panel);padding:30px;text-align:center}
 .stat .n{font-family:ui-monospace,Menlo,monospace;font-size:clamp(30px,5vw,46px);font-weight:800;
          color:var(--action);font-variant-numeric:tabular-nums;display:block;line-height:1}
@@ -343,7 +343,7 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
           remember to press.</p></div>
     </div>
     <figure class="shotwrap">
-      <img class="wide" src="img/devices.webp" width="1800" height="1684" loading="lazy"
+      <img class="wide" src="img/devices.webp" width="1800" height="1721" loading="lazy"
            alt="Quest Chronicle on an iPad and an iPhone, showing the same library of games with cover art.">
       <figcaption class="cap">One library on every device, synced through your own iCloud.</figcaption>
     </figure>
@@ -354,7 +354,7 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
           rail. It was built against a real library of nearly four thousand games.</p>
       </div>
       <figure class="shotwrap">
-        <img src="img/iphone-covers.webp" width="561" height="1145" loading="lazy"
+        <img src="img/iphone-covers.webp" width="561" height="1147" loading="lazy"
              alt="The cover grid on iPhone: a wall of game box art.">
       </figure>
     </div>
@@ -394,7 +394,7 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
         <span style="--c:var(--trophy);flex-grow:8"><b>8</b>Trophy Case</span>
         <span style="--c:var(--dim);flex-grow:1.6" title="Abandoned: 1"><b>1</b></span>
       </div>
-      <p class="cap">A 40-game library by status, the same breakdown the Achievements screen draws. Post-Game and Trophy Case count as finished: 38%.</p>
+      <p class="cap">A 40-game library by status, the same breakdown the Stats screen draws. Post-Game and Trophy Case count as finished: 38%.</p>
     </div>
   </div>
 </section>
@@ -408,10 +408,10 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
       start a Switch game and it leaves "Switch backlog" without being told.</p>
 
     <div class="screens">
-      <figure><img src="img/iphone-lists.webp" width="660" height="710" loading="lazy"
+      <figure><img src="img/iphone-lists.webp" width="660" height="775" loading="lazy"
         alt="The Lists screen on iPhone: three smart lists and two hand-made ones, each with its own colour and icon.">
         <figcaption>Hand-made and smart lists side by side, each with a colour and icon.</figcaption></figure>
-      <figure><img src="img/iphone-smartlist.webp" width="660" height="950" loading="lazy"
+      <figure><img src="img/iphone-smartlist.webp" width="660" height="976" loading="lazy"
         alt="A smart list called Switch backlog, with its rule written underneath: Console is Switch AND Status is Backlog, and the six games that match.">
         <figcaption>A smart list says its rule in plain words, under its name.</figcaption></figure>
     </div>
@@ -463,13 +463,12 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
 
     <div class="showcase">
       <figure class="shotwrap">
-        <img class="screen" src="img/iphone-gamepage.webp" width="660" height="1075" loading="lazy"
-             alt="A game's page on iPhone: the Beat Saber cover, its status and consoles, and a large Log Session button.">
+        <img class="screen" src="img/iphone-gamepage.webp" width="660" height="1276" loading="lazy"
+             alt="A game's page on iPhone: the Hades II cover, its status, its achievements, and a large Log Session button.">
       </figure>
       <div>
         <h3>The biggest button on every game</h3>
-        <p>Open a game and Log Session is the first thing your thumb finds. Tap it, add a note if
-          you want one, done.</p>
+        <p>Open a game, tap Log Session, add a note if you want one, done.</p>
         <p>Or skip the app entirely: the iPhone widget logs a game in one tap from your Home
           Screen, and Siri does it from a sentence.</p>
       </div>
@@ -495,13 +494,15 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
 <section id="sync">
   <div class="wrap reveal">
     <span class="eyebrow mono">The lazy option</span>
-    <h2>Connect Steam or Xbox and stop logging anything.</h2>
+    <h2>Connect Steam, Xbox or PlayStation and stop logging anything.</h2>
     <p>It checks every few minutes, and when it sees you've been playing something already in your
       library it writes the session itself, with how long it lasted. One evening is one session,
       however many times it looked.</p>
     <p>Steam talks to Valve directly, with <strong>your</strong> key kept on <strong>your</strong>
       device. Xbox goes through xbl.io, an independent service you sign into yourself, because
-      Microsoft offers no other way in. Either way nothing passes through a server of ours, which is
+      Microsoft offers no other way in. PlayStation signs in on Sony's own page, so the app never
+      sees your password; it's unofficial, and Sony can change it without notice. Whichever you
+      use, nothing passes through a server of ours, which is
       also why there's nothing to cancel.</p>
 
 
@@ -509,6 +510,26 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
       <div class="cell"><span class="glyph">🎙️</span><h3>Or just say so</h3>
         <p>"Hey Siri, log Hades in Quest Chronicle." Name the game in the same breath and the
           app never has to open.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <div class="wrap reveal">
+    <span class="eyebrow mono">Achievements</span>
+    <h2>Steam, Xbox and PlayStation achievements in one place.</h2>
+    <div class="showcase">
+      <div>
+        <h3>See what's close to 100%</h3>
+        <p>Each game's page shows its achievements and which ones are easiest to get next. Pin the
+          ones you're going for and they stay on your Lists screen.</p>
+        <p>Stats adds them all up: what you've unlocked, when you unlocked it, and which games are
+          nearly done.</p>
+      </div>
+      <figure class="shotwrap">
+        <img src="img/iphone-achievements.webp" width="561" height="1147" loading="lazy"
+             alt="The Achievements page in Stats on iPhone: totals across Steam, Xbox and PlayStation, and a chart of unlocks by month.">
+      </figure>
     </div>
   </div>
 </section>
@@ -522,7 +543,6 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
       against the ones you keep buying for.</p>
     <div class="stats">
       <div class="stat"><span class="n" data-to="3821">3,821</span><span class="l">games in the library it was built against</span></div>
-      <div class="stat"><span class="n" data-to="38" data-suffix="%">38%</span><span class="l">of them finished, counted honestly</span></div>
       <div class="stat"><span class="n" data-to="0">0</span><span class="l">accounts to make, servers to trust</span></div>
     </div>
     <div class="showcase flip">
@@ -686,7 +706,7 @@ function setGround(g){ ground = g; paint(); }
 /* The ribbon. Same order in both rows, but the dark row starts four themes
    along, so a theme is never stacked over itself. */
 const SCREENS = {system:"Game library", terminal:"Achievements", steampunk:"Cover grid",
-  cyberpunk:"Console statistics", anime:"Lists", scifi:"Genre statistics", arcade:"A game's page", handheld:"A smart list"};
+  cyberpunk:"Console statistics", anime:"Lists", scifi:"Activity", arcade:"A game's page", handheld:"A smart list"};
 const ribbonList = [];
 function buildTrack(el, g, offset){
   const order = THEMES.slice(offset).concat(THEMES.slice(0, offset));
