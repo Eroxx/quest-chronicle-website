@@ -340,8 +340,8 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
     </div>
     <div class="grid">
       <div class="cell"><span class="glyph">📥</span><h3>Import from Steam, Xbox or PlayStation</h3>
-        <p>See the games on your account and tick the ones to add. You can undo the whole import.
-          Xbox and PlayStation list only the games you've played.</p></div>
+        <p>See the games on your account and tick the ones to add. Games you may already have under a
+          slightly different name start unticked, and you can undo the whole import. Xbox and PlayStation list only the games you've played.</p></div>
       <div class="cell"><span class="glyph">📚</span><h3>Or bring a spreadsheet</h3>
         <p>Import a whole library from a CSV. Duplicates are caught on the way in, including the
           same game spelled two different ways.</p></div>
@@ -492,6 +492,11 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
         <h3>The timer is on your Lock Screen</h3>
         <p>Pause or stop it there on iPhone, without opening the app. On a Mac, ⇧⌘T starts and
           stops it.</p>
+        <h3>Or ask Siri</h3>
+        <p>"Start a timer for Hades in Quest Chronicle." When you're finished, "Stop the Quest
+          Chronicle timer" logs the session. In the Shortcuts app you can make one button that
+          starts and stops a single game, then put it on the Action button or an NFC tag by your
+          console.</p>
       </div>
       <figure class="shotwrap">
         <img src="img/iphone-timer.webp" width="561" height="1147" loading="lazy"
@@ -522,7 +527,8 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
     <h2>Connect Steam, Xbox or PlayStation and stop logging anything.</h2>
     <p>It checks every few minutes, and when it sees you've been playing something already in your
       library it writes the session itself, with how long it lasted. One evening is one session,
-      however many times it looked.</p>
+      however many times it looked. If you ran the timer as well, that time is only counted
+      once.</p>
     <p>Steam talks to Valve directly, with <strong>your</strong> key kept on <strong>your</strong>
       device. Xbox goes through xbl.io, an independent service you sign into yourself, because
       Microsoft offers no other way in. PlayStation signs in on Sony's own page, so the app never

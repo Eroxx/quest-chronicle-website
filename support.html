@@ -117,7 +117,7 @@ footer a{color:var(--accent)}
 
     <h3>Can it log what I play by itself?</h3>
     <p>Yes, for Steam, Xbox and PlayStation. Settings, then Accounts. PlayStation needs a sign-in on
-      Sony's own page. Steam needs a free key from steamcommunity.com/dev/apikey plus your profile
+      Sony's own page. One device is enough: the play and trophies it finds sync to your others. Steam needs a free key from steamcommunity.com/dev/apikey plus your profile
       link or 17-digit ID (your display name won't work). Xbox needs a free key from xbl.io. The
       app checks every few minutes while it is open, and when you open it again it catches up on
       anything you played while it was closed.</p>
@@ -126,11 +126,37 @@ footer a{color:var(--accent)}
     <p>Steam lists every game you own. Xbox and PlayStation list only the games you've played, so
       add the others with Add Game.</p>
 
+    <h3>Why are some games in the import unticked?</h3>
+    <p>Their names are close to a game you already have, such as a Game of the Year edition. They're
+      listed first, under "You may already have these", with the name from your library. Tick any
+      that really are different games. Tick All Shown ticks these too.</p>
+
     <h3>How does the play timer work?</h3>
     <p>Open a game and press Start Timer. Stop it on that page, or on your iPhone's Lock Screen, and
       the session is logged. If it doesn't show on the Lock Screen, turn on Live Activities for
       Quest Chronicle in the iPhone's Settings. The timer stays on the device you started it on;
       the session it logs syncs to the others.</p>
+
+    <h3>Can Siri start the timer for a game?</h3>
+    <p>Yes. Open Quest Chronicle once first, so Siri can learn your games. Then say:</p>
+    <ul>
+      <li>"Start a timer for Hades in Quest Chronicle"</li>
+      <li>"Pause the Quest Chronicle timer" or "Resume the Quest Chronicle timer"</li>
+      <li>"Stop the Quest Chronicle timer", which logs the session</li>
+    </ul>
+    <p>Siri knows up to 130 of your games by name, starting with the ones you're playing. For any
+      other, say "Start a Quest Chronicle timer" and choose it. Starting a second game logs the
+      first.</p>
+
+    <h3>Can I put one game's timer on a button?</h3>
+    <p>Yes. In the Shortcuts app, make a shortcut with Start or Stop Play Timer and choose the game.
+      Run it once to start and again to stop. You can put that shortcut on the iPhone's Action
+      button, or use an NFC tag to run it.</p>
+
+    <h3>What if I use the timer and automatic logging together?</h3>
+    <p>The time is counted once. The session you timed is kept as it is, and automatic time that
+      overlaps it is removed. If you played 15 minutes or more outside the timer, that stays as its
+      own session.</p>
 
     <h3>Where does cover art come from?</h3>
     <p>The Steam and Xbox stores, with nothing to set up. Games they don't sell, such as Nintendo's
