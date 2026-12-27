@@ -324,19 +324,29 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
 <section>
   <div class="wrap reveal">
     <span class="eyebrow mono">The library</span>
-    <h2>It fills in the covers itself.</h2>
-    <p>A library you cannot recognise at a glance is a list, not a library. Quest Chronicle pulls
-      box art automatically, matching on what you typed rather than on what you should have typed,
-      so "Froze Horizon 4" still finds Forza. When one source has nothing, it asks another.</p>
+    <h2>Type a few letters and it finds the game.</h2>
+    <div class="showcase">
+      <div>
+        <h3>The details are filled in for you</h3>
+        <p>Add Game knows 53,000 games. Pick yours from the list and it fills in the console, the
+          genre and the cover. The list is inside the app, so looking a game up works offline.</p>
+        <p>Most games sold on Steam or Xbox get their cover with nothing to set up. Nintendo and
+          PlayStation exclusives need a free SteamGridDB key, or a picture of your own.</p>
+      </div>
+      <figure class="shotwrap">
+        <img src="img/iphone-lookup.webp" width="561" height="1147" loading="lazy"
+             alt="Add New Game on iPhone: typing zel lists Zelda games with their years and consoles.">
+      </figure>
+    </div>
     <div class="grid">
-      <div class="cell"><span class="glyph">🔎</span><h3>Spelling you don't have to fix</h3>
-        <p>Fuzzy matching scored by how much of your search a candidate actually covers, so a
-          near-match wins and a coincidence doesn't.</p></div>
-      <div class="cell"><span class="glyph">📚</span><h3>Bring what you already own</h3>
+      <div class="cell"><span class="glyph">📥</span><h3>Import from Steam, Xbox or PlayStation</h3>
+        <p>See the games on your account and tick the ones to add. You can undo the whole import.
+          Xbox and PlayStation list only the games you've played.</p></div>
+      <div class="cell"><span class="glyph">📚</span><h3>Or bring a spreadsheet</h3>
         <p>Import a whole library from a CSV. Duplicates are caught on the way in, including the
           same game spelled two different ways.</p></div>
       <div class="cell"><span class="glyph">🖼️</span><h3>List or covers, one tap apart</h3>
-        <p>Names and status while you're organising; a wall of box art when you're deciding what
+        <p>Names and status while you're organizing; a wall of box art when you're deciding what
           to play. Same games, same filters, different shape.</p></div>
       <div class="cell"><span class="glyph">☁️</span><h3>The same library everywhere</h3>
         <p>iCloud sync between Mac, iPhone and iPad, continuously, with no Sync button to
@@ -365,9 +375,11 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
   <div class="wrap reveal">
     <span class="eyebrow mono">Where things stand</span>
     <h2>Five statuses. What they mean is up to you.</h2>
-    <p>Not a score out of ten. Where the lines fall is yours: for one person Trophy Case means one
+    <p>Where the lines fall is yours: for one person Trophy Case means one
       hundred per cent, for another it means "finished, and done with it". The app makes one move for
       you: log a session and a game leaves the Backlog by itself.</p>
+    <p>You can also score a game out of ten, with a line on why. Your scores show up in Stats, and
+      you can sort and build lists by them.</p>
 
     <div class="journey" id="journey" aria-label="How a game moves through the five statuses">
       <div class="stops">
@@ -409,8 +421,8 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
 
     <div class="screens">
       <figure><img src="img/iphone-lists.webp" width="660" height="775" loading="lazy"
-        alt="The Lists screen on iPhone: three smart lists and two hand-made ones, each with its own colour and icon.">
-        <figcaption>Hand-made and smart lists side by side, each with a colour and icon.</figcaption></figure>
+        alt="The Lists screen on iPhone: three smart lists and two hand-made ones, each with its own color and icon.">
+        <figcaption>Hand-made and smart lists side by side, each with a color and icon.</figcaption></figure>
       <figure><img src="img/iphone-smartlist.webp" width="660" height="976" loading="lazy"
         alt="A smart list called Switch backlog, with its rule written underneath: Console is Switch AND Status is Backlog, and the six games that match.">
         <figcaption>A smart list says its rule in plain words, under its name.</figcaption></figure>
@@ -430,10 +442,10 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
 
 
     <div class="ruleFacts">
-      <div class="fact"><span class="n" data-to="9">9</span><span class="l">fields to build rules from</span>
-        <div class="chipline"><i>Status</i><i>Genre</i><i>Console</i><i>Service</i><i>Date Added</i><i>Date Last Played</i><i>Number of Times Played</i><i>How Long to Beat (hours)</i><i>How Long to Beat Score</i></div></div>
-      <div class="fact"><span class="n" data-to="11">11</span><span class="l">ways to compare them</span>
-        <div class="chipline"><i>is</i><i>is not</i><i>contains any</i><i>contains all</i><i>is before</i><i>is after</i><i>is in the last</i><i>is greater than</i><i>is less than</i><i>is known</i><i>is unknown</i></div></div>
+      <div class="fact"><span class="n" data-to="15">15</span><span class="l">fields to build rules from</span>
+        <div class="chipline"><i>Status</i><i>Genre</i><i>Console</i><i>Service</i><i>Date Added</i><i>Date Last Played</i><i>Number of Times Played</i><i>How Long to Beat (hours)</i><i>How Long to Beat Score</i><i>Tags</i><i>Your Score</i><i>Achievements</i><i>Achievement %</i><i>Last Achievement Unlocked</i><i>Hours Left to 100%</i></div></div>
+      <div class="fact"><span class="n" data-to="14">14</span><span class="l">ways to compare them</span>
+        <div class="chipline"><i>is</i><i>is not</i><i>contains</i><i>does not contain</i><i>contains any</i><i>contains all</i><i>is before</i><i>is after</i><i>is in the last</i><i>is not in the last</i><i>is greater than</i><i>is less than</i><i>is known</i><i>is unknown</i></div></div>
       <div class="fact"><span class="n word">All · Any</span><span class="l">every rule must match, or just one</span>
         <div class="chipline"><i>Match ALL criteria</i><i>Match ANY criteria</i></div></div>
     </div>
@@ -463,15 +475,28 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
 
     <div class="showcase">
       <figure class="shotwrap">
-        <img class="screen" src="img/iphone-gamepage.webp" width="660" height="1276" loading="lazy"
-             alt="A game's page on iPhone: the Hades II cover, its status, its achievements, and a large Log Session button.">
+        <img src="img/iphone-gamepage.webp" width="561" height="1147" loading="lazy"
+             alt="The page for Celeste on iPhone: its cover, a note about where you left off, your score, and the Log Session and Start Timer buttons.">
       </figure>
       <div>
-        <h3>The biggest button on every game</h3>
-        <p>Open a game, tap Log Session, add a note if you want one, done.</p>
-        <p>Or skip the app entirely: the iPhone widget logs a game in one tap from your Home
-          Screen, and Siri does it from a sentence.</p>
+        <h3>Log it after, or time it while you play</h3>
+        <p>Log Session and Start Timer sit at the bottom of every game's page. Stop the timer and
+          the session is logged with how long you played. That's useful for a Switch or an older
+          console, which the app can't follow by itself.</p>
+        <p>You can also leave a note about where you stopped. It's at the top of the page the next
+          time you open the game, even if that's months later.</p>
       </div>
+    </div>
+    <div class="showcase flip">
+      <div>
+        <h3>The timer is on your Lock Screen</h3>
+        <p>Pause or stop it there on iPhone, without opening the app. On a Mac, ⇧⌘T starts and
+          stops it.</p>
+      </div>
+      <figure class="shotwrap">
+        <img src="img/iphone-timer.webp" width="561" height="1147" loading="lazy"
+             alt="The iPhone Lock Screen with a play timer for Hades II, and Pause and Stop buttons.">
+      </figure>
     </div>
 
     <div class="grid">
@@ -504,12 +529,32 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
       sees your password; it's unofficial, and Sony can change it without notice. Whichever you
       use, nothing passes through a server of ours, which is
       also why there's nothing to cancel.</p>
+    <p>If an account stops working, the Games and Activity screens say so, with a button to fix it.</p>
 
 
     <div class="grid one">
       <div class="cell"><span class="glyph">🎙️</span><h3>Or just say so</h3>
         <p>"Hey Siri, log Hades in Quest Chronicle." Name the game in the same breath and the
           app never has to open.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="picker" class="band">
+  <div class="wrap reveal">
+    <span class="eyebrow mono">Surprise Me</span>
+    <h2>Can't decide what to play?</h2>
+    <div class="showcase">
+      <div>
+        <p>Say how long a game you want, what you're playing on, and whether it should be new or
+          one you've started. Surprise Me picks one from your library that fits. If it isn't what
+          you're in the mood for, ask for another.</p>
+        <p>It can also stick to the genres you score highly.</p>
+      </div>
+      <figure class="shotwrap">
+        <img src="img/iphone-picker.webp" width="561" height="1147" loading="lazy"
+             alt="Surprise Me on iPhone: one suggested game, with choices for length, console, genre, and new or started.">
+      </figure>
     </div>
   </div>
 </section>
@@ -538,8 +583,7 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
   <div class="wrap reveal">
     <span class="eyebrow mono">What it adds up to</span>
     <h2>Then it tells you what you actually do.</h2>
-    <p>Every figure is built out of sessions that happened, not out of a score you gave something
-      once. What you finish and what you abandon. Which consoles and genres really get played, as
+    <p>The figures come from sessions that happened. They show what you finish and what you abandon, and which consoles and genres really get played, as
       against the ones you keep buying for.</p>
     <div class="stats">
       <div class="stat"><span class="n" data-to="3821">3,821</span><span class="l">games in the library it was built against</span></div>
@@ -556,6 +600,17 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
           and which genres you really reach for — laid out together, so the pattern is visible
           rather than something you assemble in your head.</p>
       </div>
+    </div>
+    <div class="showcase">
+      <div>
+        <h3>Your year on one page</h3>
+        <p>Your hours, the games you played most, what you finished and what you unlocked. Share it
+          as a picture.</p>
+      </div>
+      <figure class="shotwrap">
+        <img src="img/iphone-year.webp" width="561" height="1147" loading="lazy"
+             alt="Your Year on iPhone: hours played, games finished, achievements, the most played games and sessions by month.">
+      </figure>
     </div>
   </div>
 </section>
@@ -576,6 +631,12 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
         <p>Attach a keyboard and every shortcut below works there too. Split View and Stage Manager
           both behave — the library narrows to the single-pane layout and keeps going.</p>
       </div>
+    </div>
+    <div class="grid">
+      <div class="cell"><span class="glyph">🔠</span><h3>Text at the size you use</h3>
+        <p>On iPhone and iPad the app follows your Text Size setting, up to the very large sizes.</p></div>
+      <div class="cell"><span class="glyph">🗣️</span><h3>Works with VoiceOver</h3>
+        <p>Games, covers and buttons say what they are.</p></div>
     </div>
   </div>
 </section>
@@ -620,8 +681,9 @@ footer{padding:60px 0;border-top:1px solid var(--rule);color:var(--dim);font-siz
     <span class="eyebrow mono">Yours</span>
     <h2>Your library, your iCloud, nobody else's business.</h2>
     <p>No analytics, no crash reporting, no advertising, no profile built about you, nothing sold
-      or shared. Your games travel between your devices through your own Apple account and nowhere
-      else.</p>
+      or shared. Your games travel between your devices through your own
+      Apple account. To find a cover, the app sends the game's title to the Steam and Xbox stores, and
+      nothing about you.</p>
     <p><a href="privacy.html">The privacy policy</a> says the same thing at length, and it was
       written by reading every network call in the source rather than from memory.</p>
   </div>
